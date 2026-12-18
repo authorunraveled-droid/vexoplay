@@ -1,1 +1,84 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>VexoPlay - Premium Video</title>
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;background:#101010;color:white;
+ font-family:Arial,sans-serif
+}
+header{
+ background:#191919;padding:18px;
+ display:flex;justify-content:space-between;
+ align-items:center;border-bottom:2px solid #ff7900
+}
+.logo{font-size:26px;font-weight:bold;color:#ff7900}
+nav{padding:15px;background:#202020}
+nav a{color:white;text-decoration:none;margin-right:18px}
+.search{padding:12px;width:90%;margin:15px 5%;
+ background:#292929;border:0;border-radius:8px;color:white}
+h2{padding:0 15px;color:#ff7900}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;padding:12px}
+.card{background:#222;border-radius:9px;overflow:hidden}
+.thumb{
+ height:110px;background:#383838;
+ display:flex;align-items:center;justify-content:center;
+ color:#ff7900;font-size:30px
+}
+.card p{padding:0 10px;font-size:14px}
+footer{text-align:center;padding:25px;color:#aaa}
+button{background:#ff7900;border:0;padding:12px;
+ border-radius:6px;font-weight:bold}
+</style>
+</head>
+<body>
+<header>
+ <div class="logo">VexoPlay</div>
+ <button>Login</button>
+</header>
+<nav>
+ <a href="#">Home</a>
+ <a href="#categories">Categories</a>
+ <a href="#premium">Premium</a>
+</nav>
+
+<input class="search" placeholder="Search videos...">
+
+<h2>Featured Videos</h2>
+<div class="grid">
+ <div class="card">
+  <div class="thumb">▶</div>
+  <p>Featured Video 01</p>
+ </div>
+ <div class="card">
+  <div class="thumb">▶</div>
+  <p>Featured Video 02</p>
+ </div>
+ <div class="card">
+  <div class="thumb">▶</div>
+  <p>Featured Video 03</p>
+ </div>
+ <div class="card">
+  <div class="thumb">▶</div>
+  <p>Featured Video 04</p>
+ </div>
+</div>
+
+<h2 id="categories">Categories</h2>
+<div class="grid">
+ <div class="card"><p>Popular</p></div>
+ <div class="card"><p>Latest</p></div>
+ <div class="card"><p>HD Videos</p></div>
+ <div class="card"><p>Premium</p></div>
+</div>
+
+<footer>
+ VexoPlay © 2026<br>
+ Adults 18+ only. Legal content only.
+</footer>
+</body>
+</html>
